@@ -74,6 +74,11 @@ class ClassCard extends StatelessWidget {
                     label: Text(skillClass.location),
                     visualDensity: VisualDensity.compact,
                   ),
+                  Chip(
+                    avatar: const Icon(Icons.star_rounded, size: 16, color: Colors.amber),
+                    label: Text(skillClass.rating.toStringAsFixed(1)),
+                    visualDensity: VisualDensity.compact,
+                  ),
                 ],
               ),
             ],

@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../data/class_catalog.dart';
+import '../data/review_catalog.dart';
 import '../models/learning_centre.dart';
 import '../widgets/class_card.dart';
 
@@ -81,6 +82,42 @@ class CentreProfileScreen extends StatelessWidget {
             (item) => Padding(
               padding: const EdgeInsets.only(bottom: 10),
               child: ClassCard(skillClass: item),
+            ),
+          ),
+          const SizedBox(height: 16),
+          Text(
+            'Sample Parent Reviews (Demo)',
+            style: theme.textTheme.titleLarge,
+          ),
+          const SizedBox(height: 6),
+          Text(
+            'These are sample demo reviews for preview only, not real parent feedback.',
+            style: theme.textTheme.bodyMedium,
+          ),
+          const SizedBox(height: 10),
+          ...classes.expand((item) => reviewsForClass(item.id)).map(
+            (review) => Card(
+              margin: const EdgeInsets.only(bottom: 10),
+              child: Padding(
+                padding: const EdgeInsets.all(14),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Expanded(
+                          child: Text(review.parentName, style: theme.textTheme.titleMedium),
+                        ),
+                        const Icon(Icons.star_rounded, size: 18, color: Colors.amber),
+                        const SizedBox(width: 4),
+                        Text(review.rating.toStringAsFixed(1), style: theme.textTheme.labelLarge),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                    Text(review.comment, style: theme.textTheme.bodyMedium),
+                  ],
+                ),
+              ),
             ),
           ),
         ],
