@@ -4,6 +4,7 @@ import '../data/class_catalog.dart';
 import '../data/review_catalog.dart';
 import '../models/learning_centre.dart';
 import '../widgets/class_card.dart';
+import 'trial_booking_screen.dart';
 
 class CentreProfileScreen extends StatelessWidget {
   const CentreProfileScreen({
@@ -81,7 +82,16 @@ class CentreProfileScreen extends StatelessWidget {
           ...classes.map(
             (item) => Padding(
               padding: const EdgeInsets.only(bottom: 10),
-              child: ClassCard(skillClass: item),
+              child: ClassCard(
+                skillClass: item,
+                onTap: () {
+                  Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      builder: (_) => TrialBookingScreen(initialClass: item),
+                    ),
+                  );
+                },
+              ),
             ),
           ),
           const SizedBox(height: 16),
