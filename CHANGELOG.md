@@ -4,6 +4,63 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
+## [6d3fd10] - 2026-12-31 15:20:45 IST
+
+- **Progression**: `dbfbd30` --> `a78cfc2` --> `6d3fd10`
+- **Old Commit Hash**: `dbfbd30`
+- **New Commit Hash**: `6d3fd10`
+- **Timestamp (IST)**: `2026-12-31 15:20:45 IST`
+- **Commit Message**: `organize the project`
+
+### Progression Summary
+Added Source-Code/lib/data/.gitkeep and Source-Code/assets/images/.gitkeep to establish dedicated folders for app data and image assets.
+Kept the existing Source-Code/lib/screens/ and Source-Code/lib/widgets/ structure intact for simple, modular updates.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
+It captures the request to create clear folders for screens, widgets, images, and app data while keeping the code simple and easy to update.
+It also shows invoking /commit-progression-changelog-builder with the commit message "organize the project".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
 ## [dbfbd30] - 2026-12-31 15:16:49 IST
 
 - **Progression**: `913728d` --> `1bef914` --> `dbfbd30`
@@ -21,6 +78,63 @@ Confirmed flutter analyze passes with zero issues in Source-Code/.
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
 It captures the request to check Flutter and Android tools and set up the project so it can run and build on an Android phone.
 It also shows invoking /commit-progression-changelog-builder with the commit message "set up flutter".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
+## [6d3fd10] - 2026-12-31 15:20:45 IST
+
+- **Progression**: `dbfbd30` --> `a78cfc2` --> `6d3fd10`
+- **Old Commit Hash**: `dbfbd30`
+- **New Commit Hash**: `6d3fd10`
+- **Timestamp (IST)**: `2026-12-31 15:20:45 IST`
+- **Commit Message**: `organize the project`
+
+### Progression Summary
+Added Source-Code/lib/data/.gitkeep and Source-Code/assets/images/.gitkeep to establish dedicated folders for app data and image assets.
+Kept the existing Source-Code/lib/screens/ and Source-Code/lib/widgets/ structure intact for simple, modular updates.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
+It captures the request to create clear folders for screens, widgets, images, and app data while keeping the code simple and easy to update.
+It also shows invoking /commit-progression-changelog-builder with the commit message "organize the project".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
 
 ---
 
@@ -45,6 +159,63 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
+## [6d3fd10] - 2026-12-31 15:20:45 IST
+
+- **Progression**: `dbfbd30` --> `a78cfc2` --> `6d3fd10`
+- **Old Commit Hash**: `dbfbd30`
+- **New Commit Hash**: `6d3fd10`
+- **Timestamp (IST)**: `2026-12-31 15:20:45 IST`
+- **Commit Message**: `organize the project`
+
+### Progression Summary
+Added Source-Code/lib/data/.gitkeep and Source-Code/assets/images/.gitkeep to establish dedicated folders for app data and image assets.
+Kept the existing Source-Code/lib/screens/ and Source-Code/lib/widgets/ structure intact for simple, modular updates.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
+It captures the request to create clear folders for screens, widgets, images, and app data while keeping the code simple and easy to update.
+It also shows invoking /commit-progression-changelog-builder with the commit message "organize the project".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
 ## [dbfbd30] - 2026-12-31 15:16:49 IST
 
 - **Progression**: `913728d` --> `1bef914` --> `dbfbd30`
@@ -62,6 +233,63 @@ Confirmed flutter analyze passes with zero issues in Source-Code/.
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
 It captures the request to check Flutter and Android tools and set up the project so it can run and build on an Android phone.
 It also shows invoking /commit-progression-changelog-builder with the commit message "set up flutter".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
+## [6d3fd10] - 2026-12-31 15:20:45 IST
+
+- **Progression**: `dbfbd30` --> `a78cfc2` --> `6d3fd10`
+- **Old Commit Hash**: `dbfbd30`
+- **New Commit Hash**: `6d3fd10`
+- **Timestamp (IST)**: `2026-12-31 15:20:45 IST`
+- **Commit Message**: `organize the project`
+
+### Progression Summary
+Added Source-Code/lib/data/.gitkeep and Source-Code/assets/images/.gitkeep to establish dedicated folders for app data and image assets.
+Kept the existing Source-Code/lib/screens/ and Source-Code/lib/widgets/ structure intact for simple, modular updates.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
+It captures the request to create clear folders for screens, widgets, images, and app data while keeping the code simple and easy to update.
+It also shows invoking /commit-progression-changelog-builder with the commit message "organize the project".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
 
 ---
 
@@ -87,6 +315,63 @@ A newer log, 2026-12-10__23-00-00.log, is empty, and no root keylogger/ logs exi
 
 ---
 
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
+## [6d3fd10] - 2026-12-31 15:20:45 IST
+
+- **Progression**: `dbfbd30` --> `a78cfc2` --> `6d3fd10`
+- **Old Commit Hash**: `dbfbd30`
+- **New Commit Hash**: `6d3fd10`
+- **Timestamp (IST)**: `2026-12-31 15:20:45 IST`
+- **Commit Message**: `organize the project`
+
+### Progression Summary
+Added Source-Code/lib/data/.gitkeep and Source-Code/assets/images/.gitkeep to establish dedicated folders for app data and image assets.
+Kept the existing Source-Code/lib/screens/ and Source-Code/lib/widgets/ structure intact for simple, modular updates.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
+It captures the request to create clear folders for screens, widgets, images, and app data while keeping the code simple and easy to update.
+It also shows invoking /commit-progression-changelog-builder with the commit message "organize the project".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
 ## [dbfbd30] - 2026-12-31 15:16:49 IST
 
 - **Progression**: `913728d` --> `1bef914` --> `dbfbd30`
@@ -104,6 +389,63 @@ Confirmed flutter analyze passes with zero issues in Source-Code/.
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
 It captures the request to check Flutter and Android tools and set up the project so it can run and build on an Android phone.
 It also shows invoking /commit-progression-changelog-builder with the commit message "set up flutter".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
+## [6d3fd10] - 2026-12-31 15:20:45 IST
+
+- **Progression**: `dbfbd30` --> `a78cfc2` --> `6d3fd10`
+- **Old Commit Hash**: `dbfbd30`
+- **New Commit Hash**: `6d3fd10`
+- **Timestamp (IST)**: `2026-12-31 15:20:45 IST`
+- **Commit Message**: `organize the project`
+
+### Progression Summary
+Added Source-Code/lib/data/.gitkeep and Source-Code/assets/images/.gitkeep to establish dedicated folders for app data and image assets.
+Kept the existing Source-Code/lib/screens/ and Source-Code/lib/widgets/ structure intact for simple, modular updates.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
+It captures the request to create clear folders for screens, widgets, images, and app data while keeping the code simple and easy to update.
+It also shows invoking /commit-progression-changelog-builder with the commit message "organize the project".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
 
 ---
 
@@ -128,6 +470,63 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
+## [6d3fd10] - 2026-12-31 15:20:45 IST
+
+- **Progression**: `dbfbd30` --> `a78cfc2` --> `6d3fd10`
+- **Old Commit Hash**: `dbfbd30`
+- **New Commit Hash**: `6d3fd10`
+- **Timestamp (IST)**: `2026-12-31 15:20:45 IST`
+- **Commit Message**: `organize the project`
+
+### Progression Summary
+Added Source-Code/lib/data/.gitkeep and Source-Code/assets/images/.gitkeep to establish dedicated folders for app data and image assets.
+Kept the existing Source-Code/lib/screens/ and Source-Code/lib/widgets/ structure intact for simple, modular updates.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
+It captures the request to create clear folders for screens, widgets, images, and app data while keeping the code simple and easy to update.
+It also shows invoking /commit-progression-changelog-builder with the commit message "organize the project".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
 ## [dbfbd30] - 2026-12-31 15:16:49 IST
 
 - **Progression**: `913728d` --> `1bef914` --> `dbfbd30`
@@ -145,6 +544,63 @@ Confirmed flutter analyze passes with zero issues in Source-Code/.
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
 It captures the request to check Flutter and Android tools and set up the project so it can run and build on an Android phone.
 It also shows invoking /commit-progression-changelog-builder with the commit message "set up flutter".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
+## [6d3fd10] - 2026-12-31 15:20:45 IST
+
+- **Progression**: `dbfbd30` --> `a78cfc2` --> `6d3fd10`
+- **Old Commit Hash**: `dbfbd30`
+- **New Commit Hash**: `6d3fd10`
+- **Timestamp (IST)**: `2026-12-31 15:20:45 IST`
+- **Commit Message**: `organize the project`
+
+### Progression Summary
+Added Source-Code/lib/data/.gitkeep and Source-Code/assets/images/.gitkeep to establish dedicated folders for app data and image assets.
+Kept the existing Source-Code/lib/screens/ and Source-Code/lib/widgets/ structure intact for simple, modular updates.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
+It captures the request to create clear folders for screens, widgets, images, and app data while keeping the code simple and easy to update.
+It also shows invoking /commit-progression-changelog-builder with the commit message "organize the project".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
 
 ---
 
@@ -170,6 +626,63 @@ No root-path keylog matched this commit; start the promoted keylogger/Windows co
 
 ---
 
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
+## [6d3fd10] - 2026-12-31 15:20:45 IST
+
+- **Progression**: `dbfbd30` --> `a78cfc2` --> `6d3fd10`
+- **Old Commit Hash**: `dbfbd30`
+- **New Commit Hash**: `6d3fd10`
+- **Timestamp (IST)**: `2026-12-31 15:20:45 IST`
+- **Commit Message**: `organize the project`
+
+### Progression Summary
+Added Source-Code/lib/data/.gitkeep and Source-Code/assets/images/.gitkeep to establish dedicated folders for app data and image assets.
+Kept the existing Source-Code/lib/screens/ and Source-Code/lib/widgets/ structure intact for simple, modular updates.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
+It captures the request to create clear folders for screens, widgets, images, and app data while keeping the code simple and easy to update.
+It also shows invoking /commit-progression-changelog-builder with the commit message "organize the project".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
 ## [dbfbd30] - 2026-12-31 15:16:49 IST
 
 - **Progression**: `913728d` --> `1bef914` --> `dbfbd30`
@@ -187,6 +700,63 @@ Confirmed flutter analyze passes with zero issues in Source-Code/.
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
 It captures the request to check Flutter and Android tools and set up the project so it can run and build on an Android phone.
 It also shows invoking /commit-progression-changelog-builder with the commit message "set up flutter".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
+## [6d3fd10] - 2026-12-31 15:20:45 IST
+
+- **Progression**: `dbfbd30` --> `a78cfc2` --> `6d3fd10`
+- **Old Commit Hash**: `dbfbd30`
+- **New Commit Hash**: `6d3fd10`
+- **Timestamp (IST)**: `2026-12-31 15:20:45 IST`
+- **Commit Message**: `organize the project`
+
+### Progression Summary
+Added Source-Code/lib/data/.gitkeep and Source-Code/assets/images/.gitkeep to establish dedicated folders for app data and image assets.
+Kept the existing Source-Code/lib/screens/ and Source-Code/lib/widgets/ structure intact for simple, modular updates.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
+It captures the request to create clear folders for screens, widgets, images, and app data while keeping the code simple and easy to update.
+It also shows invoking /commit-progression-changelog-builder with the commit message "organize the project".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
 
 ---
 
@@ -211,6 +781,63 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
+## [6d3fd10] - 2026-12-31 15:20:45 IST
+
+- **Progression**: `dbfbd30` --> `a78cfc2` --> `6d3fd10`
+- **Old Commit Hash**: `dbfbd30`
+- **New Commit Hash**: `6d3fd10`
+- **Timestamp (IST)**: `2026-12-31 15:20:45 IST`
+- **Commit Message**: `organize the project`
+
+### Progression Summary
+Added Source-Code/lib/data/.gitkeep and Source-Code/assets/images/.gitkeep to establish dedicated folders for app data and image assets.
+Kept the existing Source-Code/lib/screens/ and Source-Code/lib/widgets/ structure intact for simple, modular updates.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
+It captures the request to create clear folders for screens, widgets, images, and app data while keeping the code simple and easy to update.
+It also shows invoking /commit-progression-changelog-builder with the commit message "organize the project".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
 ## [dbfbd30] - 2026-12-31 15:16:49 IST
 
 - **Progression**: `913728d` --> `1bef914` --> `dbfbd30`
@@ -228,5 +855,62 @@ Confirmed flutter analyze passes with zero issues in Source-Code/.
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
 It captures the request to check Flutter and Android tools and set up the project so it can run and build on an Android phone.
 It also shows invoking /commit-progression-changelog-builder with the commit message "set up flutter".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
+
+---
+
+## [6d3fd10] - 2026-12-31 15:20:45 IST
+
+- **Progression**: `dbfbd30` --> `a78cfc2` --> `6d3fd10`
+- **Old Commit Hash**: `dbfbd30`
+- **New Commit Hash**: `6d3fd10`
+- **Timestamp (IST)**: `2026-12-31 15:20:45 IST`
+- **Commit Message**: `organize the project`
+
+### Progression Summary
+Added Source-Code/lib/data/.gitkeep and Source-Code/assets/images/.gitkeep to establish dedicated folders for app data and image assets.
+Kept the existing Source-Code/lib/screens/ and Source-Code/lib/widgets/ structure intact for simple, modular updates.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records this session in Visual Studio Code on nithis-01.
+It captures the request to create clear folders for screens, widgets, images, and app data while keeping the code simple and easy to update.
+It also shows invoking /commit-progression-changelog-builder with the commit message "organize the project".
+
+---
+
+## [66734eb] - 2026-12-31 15:29:04 IST
+
+- **Progression**: `6d3fd10` --> `66734eb`
+- **Old Commit Hash**: `6d3fd10`
+- **New Commit Hash**: `66734eb`
+- **Timestamp (IST)**: `2026-12-31 15:29:04 IST`
+- **Commit Message**: `build the home screen`
+
+### Progression Summary
+Updated Source-Code/lib/theme/app_theme.dart with a clean, friendly Material 3 light and dark theme.
+Added readable typography, 48x48 minimum tap targets for buttons, rounded card shapes, and styled input fields.
+Verified the updated theme with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures the previous folder organization steps; the latest prompt for clean colors, readable text, and easy-to-tap buttons was not yet flushed to the log file.
 
 ---
