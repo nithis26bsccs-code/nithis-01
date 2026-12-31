@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../data/class_catalog.dart';
 import '../models/skill_class.dart';
+import '../widgets/class_card.dart';
 
 class ExploreScreen extends StatefulWidget {
   const ExploreScreen({super.key});
@@ -240,66 +241,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                     itemCount: results.length,
                     separatorBuilder: (_, _) => const SizedBox(height: 10),
                     itemBuilder: (context, index) {
-                      final item = results[index];
-                      return Card(
-                        child: Padding(
-                          padding: const EdgeInsets.all(14),
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Row(
-                                children: [
-                                  CircleAvatar(
-                                    backgroundColor: item.category.color.withValues(alpha: 0.12),
-                                    child: Icon(item.category.icon, color: item.category.color),
-                                  ),
-                                  const SizedBox(width: 12),
-                                  Expanded(
-                                    child: Column(
-                                      crossAxisAlignment: CrossAxisAlignment.start,
-                                      children: [
-                                        Text(item.title, style: theme.textTheme.titleMedium),
-                                        Text(
-                                          '${item.providerName} • ${item.location}',
-                                          style: theme.textTheme.bodyMedium,
-                                        ),
-                                      ],
-                                    ),
-                                  ),
-                                  Text(
-                                    '\$${item.pricePerMonth}/mo',
-                                    style: theme.textTheme.titleMedium?.copyWith(
-                                      color: theme.colorScheme.primary,
-                                    ),
-                                  ),
-                                ],
-                              ),
-                              const SizedBox(height: 10),
-                              Text(item.description, style: theme.textTheme.bodyMedium),
-                              const SizedBox(height: 10),
-                              Wrap(
-                                spacing: 8,
-                                runSpacing: 6,
-                                children: [
-                                  Chip(
-                                    label: Text('Ages ${item.ageMin}–${item.ageMax}'),
-                                    visualDensity: VisualDensity.compact,
-                                  ),
-                                  Chip(
-                                    label: Text(item.availableDays.join(', ')),
-                                    visualDensity: VisualDensity.compact,
-                                  ),
-                                  Chip(
-                                    avatar: const Icon(Icons.star_rounded, size: 16, color: Colors.amber),
-                                    label: Text(item.rating.toStringAsFixed(1)),
-                                    visualDensity: VisualDensity.compact,
-                                  ),
-                                ],
-                              ),
-                            ],
-                          ),
-                        ),
-                      );
+                      return ClassCard(skillClass: results[index]);
                     },
                   ),
           ),
