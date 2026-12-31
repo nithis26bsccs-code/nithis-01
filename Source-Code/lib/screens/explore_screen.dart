@@ -1,8 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/centre_catalog.dart';
 import '../data/class_catalog.dart';
 import '../models/skill_class.dart';
 import '../widgets/class_card.dart';
+import 'centre_profile_screen.dart';
 
 class ExploreScreen extends StatefulWidget {
   const ExploreScreen({super.key});
@@ -241,7 +243,18 @@ class _ExploreScreenState extends State<ExploreScreen> {
                     itemCount: results.length,
                     separatorBuilder: (_, _) => const SizedBox(height: 10),
                     itemBuilder: (context, index) {
-                      return ClassCard(skillClass: results[index]);
+                      final item = results[index];
+                      return ClassCard(
+                        skillClass: item,
+                        onTap: () {
+                          final centre = findCentreByName(item.providerName);
+                          Navigator.of(context).push(
+                            MaterialPageRoute<void>(
+                              builder: (_) => CentreProfileScreen(centre: centre),
+                            ),
+                          );
+                        },
+                      );
                     },
                   ),
           ),
