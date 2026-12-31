@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -20,6 +39,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -42,6 +80,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -58,6 +115,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -80,6 +156,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -96,6 +191,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -118,6 +232,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -134,6 +267,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -156,6 +308,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -172,6 +343,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -194,6 +384,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -210,6 +419,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -232,6 +460,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -248,6 +495,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -270,6 +536,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -286,6 +571,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -308,6 +612,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -324,6 +647,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -346,6 +688,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -362,6 +723,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -384,6 +764,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -400,6 +799,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -422,6 +840,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -438,6 +875,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -460,6 +916,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -476,6 +951,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -498,6 +992,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -514,6 +1027,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -536,6 +1068,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -552,6 +1103,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -574,6 +1144,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -590,6 +1179,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -612,6 +1220,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -628,6 +1255,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -650,6 +1296,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -666,6 +1331,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -688,6 +1372,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -704,6 +1407,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -726,6 +1448,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -742,6 +1483,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -764,6 +1524,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -780,6 +1559,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -802,6 +1600,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -818,6 +1635,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -840,6 +1676,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -856,6 +1711,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -878,6 +1752,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -894,6 +1787,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -916,6 +1828,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -932,6 +1863,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -954,6 +1904,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -970,6 +1939,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -992,6 +1980,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1008,6 +2015,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1030,6 +2056,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1046,6 +2091,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1068,6 +2132,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1084,6 +2167,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1106,6 +2208,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1122,6 +2243,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1144,6 +2284,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1160,6 +2319,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1182,6 +2360,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1198,6 +2395,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1221,6 +2437,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1237,6 +2472,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1259,6 +2513,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1275,6 +2548,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1297,6 +2589,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1313,6 +2624,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1335,6 +2665,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1351,6 +2700,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1373,6 +2741,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1389,6 +2776,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1411,6 +2817,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1427,6 +2852,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1449,6 +2893,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1465,6 +2928,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1487,6 +2969,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1503,6 +3004,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1525,6 +3045,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1541,6 +3080,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1563,6 +3121,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1579,6 +3156,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1601,6 +3197,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1617,6 +3232,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1639,6 +3273,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1655,6 +3308,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1677,6 +3349,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1693,6 +3384,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1715,6 +3425,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1731,6 +3460,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1753,6 +3501,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1769,6 +3536,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1791,6 +3577,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1807,6 +3612,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1829,6 +3653,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1845,6 +3688,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1867,6 +3729,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1883,6 +3764,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1905,6 +3805,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1921,6 +3840,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1943,6 +3881,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1959,6 +3916,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -1981,6 +3957,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -1997,6 +3992,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2019,6 +4033,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2035,6 +4068,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2057,6 +4109,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2073,6 +4144,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2095,6 +4185,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2111,6 +4220,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2133,6 +4261,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2149,6 +4296,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2171,6 +4337,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2187,6 +4372,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2209,6 +4413,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2225,6 +4448,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2247,6 +4489,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2263,6 +4524,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2285,6 +4565,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2301,6 +4600,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2323,6 +4641,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2339,6 +4676,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2361,6 +4717,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2377,6 +4752,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2399,6 +4793,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2415,6 +4828,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2439,6 +4871,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2455,6 +4906,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2477,6 +4947,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2493,6 +4982,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2515,6 +5023,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2531,6 +5058,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2553,6 +5099,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2569,6 +5134,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2591,6 +5175,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2607,6 +5210,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2629,6 +5251,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2645,6 +5286,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2667,6 +5327,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2683,6 +5362,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2705,6 +5403,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2721,6 +5438,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2743,6 +5479,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2759,6 +5514,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2781,6 +5555,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2797,6 +5590,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2819,6 +5631,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2835,6 +5666,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2857,6 +5707,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2873,6 +5742,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2895,6 +5783,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2911,6 +5818,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2933,6 +5859,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2949,6 +5894,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -2971,6 +5935,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -2987,6 +5970,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3009,6 +6011,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3025,6 +6046,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3047,6 +6087,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3063,6 +6122,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3085,6 +6163,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3101,6 +6198,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3123,6 +6239,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3139,6 +6274,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3161,6 +6315,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3177,6 +6350,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3199,6 +6391,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3215,6 +6426,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3237,6 +6467,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3253,6 +6502,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3275,6 +6543,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3291,6 +6578,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3313,6 +6619,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3329,6 +6654,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3351,6 +6695,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3367,6 +6730,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3389,6 +6771,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3405,6 +6806,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3427,6 +6847,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3443,6 +6882,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3465,6 +6923,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3481,6 +6958,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3503,6 +6999,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3519,6 +7034,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3541,6 +7075,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3557,6 +7110,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3579,6 +7151,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3595,6 +7186,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3617,6 +7227,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3633,6 +7262,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3656,6 +7304,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3672,6 +7339,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3694,6 +7380,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3710,6 +7415,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3732,6 +7456,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3748,6 +7491,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3770,6 +7532,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3786,6 +7567,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3808,6 +7608,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3824,6 +7643,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3846,6 +7684,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3862,6 +7719,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3884,6 +7760,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3900,6 +7795,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3922,6 +7836,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3938,6 +7871,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3960,6 +7912,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -3976,6 +7947,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -3998,6 +7988,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4014,6 +8023,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4036,6 +8064,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4052,6 +8099,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4074,6 +8140,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4090,6 +8175,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4112,6 +8216,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4128,6 +8251,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4150,6 +8292,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4166,6 +8327,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4188,6 +8368,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4204,6 +8403,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4226,6 +8444,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4242,6 +8479,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4264,6 +8520,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4280,6 +8555,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4302,6 +8596,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4318,6 +8631,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4340,6 +8672,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4356,6 +8707,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4378,6 +8748,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4394,6 +8783,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4416,6 +8824,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4432,6 +8859,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4454,6 +8900,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4470,6 +8935,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4492,6 +8976,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4508,6 +9011,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4530,6 +9052,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4546,6 +9087,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4568,6 +9128,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4584,6 +9163,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4606,6 +9204,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4622,6 +9239,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4644,6 +9280,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4660,6 +9315,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4682,6 +9356,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4698,6 +9391,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4720,6 +9432,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4736,6 +9467,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4758,6 +9508,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4774,6 +9543,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4796,6 +9584,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4812,6 +9619,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4834,6 +9660,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4850,6 +9695,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4875,6 +9739,25 @@ A newer log, 2026-12-10__23-00-00.log, is empty, and no root keylogger/ logs exi
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4891,6 +9774,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4913,6 +9815,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4929,6 +9850,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4951,6 +9891,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -4967,6 +9926,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -4989,6 +9967,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5005,6 +10002,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5027,6 +10043,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5043,6 +10078,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5065,6 +10119,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5081,6 +10154,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5103,6 +10195,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5119,6 +10230,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5141,6 +10271,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5157,6 +10306,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5179,6 +10347,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5195,6 +10382,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5217,6 +10423,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5233,6 +10458,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5255,6 +10499,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5271,6 +10534,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5293,6 +10575,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5309,6 +10610,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5331,6 +10651,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5347,6 +10686,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5369,6 +10727,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5385,6 +10762,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5407,6 +10803,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5423,6 +10838,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5445,6 +10879,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5461,6 +10914,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5483,6 +10955,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5499,6 +10990,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5521,6 +11031,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5537,6 +11066,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5559,6 +11107,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5575,6 +11142,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5597,6 +11183,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5613,6 +11218,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5635,6 +11259,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5651,6 +11294,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5673,6 +11335,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5689,6 +11370,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5711,6 +11411,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5727,6 +11446,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5749,6 +11487,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5765,6 +11522,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5787,6 +11563,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5803,6 +11598,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5825,6 +11639,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5841,6 +11674,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5863,6 +11715,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5879,6 +11750,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5901,6 +11791,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5917,6 +11826,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5939,6 +11867,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5955,6 +11902,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -5977,6 +11943,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -5993,6 +11978,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6015,6 +12019,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6031,6 +12054,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6053,6 +12095,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6069,6 +12130,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6092,6 +12172,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6108,6 +12207,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6130,6 +12248,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6146,6 +12283,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6168,6 +12324,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6184,6 +12359,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6206,6 +12400,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6222,6 +12435,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6244,6 +12476,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6260,6 +12511,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6282,6 +12552,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6298,6 +12587,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6320,6 +12628,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6336,6 +12663,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6358,6 +12704,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6374,6 +12739,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6396,6 +12780,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6412,6 +12815,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6434,6 +12856,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6450,6 +12891,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6472,6 +12932,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6488,6 +12967,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6510,6 +13008,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6526,6 +13043,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6548,6 +13084,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6564,6 +13119,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6586,6 +13160,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6602,6 +13195,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6624,6 +13236,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6640,6 +13271,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6662,6 +13312,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6678,6 +13347,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6700,6 +13388,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6716,6 +13423,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6738,6 +13464,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6754,6 +13499,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6776,6 +13540,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6792,6 +13575,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6814,6 +13616,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6830,6 +13651,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6852,6 +13692,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6868,6 +13727,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6890,6 +13768,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6906,6 +13803,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6928,6 +13844,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6944,6 +13879,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -6966,6 +13920,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -6982,6 +13955,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7004,6 +13996,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7020,6 +14031,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7042,6 +14072,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7058,6 +14107,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7080,6 +14148,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7096,6 +14183,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7118,6 +14224,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7134,6 +14259,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7156,6 +14300,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7172,6 +14335,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7194,6 +14376,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7210,6 +14411,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7232,6 +14452,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7248,6 +14487,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7270,6 +14528,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7286,6 +14563,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7310,6 +14606,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7326,6 +14641,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7348,6 +14682,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7364,6 +14717,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7386,6 +14758,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7402,6 +14793,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7424,6 +14834,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7440,6 +14869,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7462,6 +14910,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7478,6 +14945,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7500,6 +14986,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7516,6 +15021,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7538,6 +15062,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7554,6 +15097,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7576,6 +15138,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7592,6 +15173,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7614,6 +15214,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7630,6 +15249,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7652,6 +15290,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7668,6 +15325,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7690,6 +15366,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7706,6 +15401,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7728,6 +15442,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7744,6 +15477,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7766,6 +15518,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7782,6 +15553,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7804,6 +15594,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7820,6 +15629,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7842,6 +15670,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7858,6 +15705,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7880,6 +15746,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7896,6 +15781,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7918,6 +15822,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7934,6 +15857,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7956,6 +15898,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -7972,6 +15933,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -7994,6 +15974,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8010,6 +16009,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8032,6 +16050,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8048,6 +16085,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8070,6 +16126,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8086,6 +16161,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8108,6 +16202,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8124,6 +16237,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8146,6 +16278,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8162,6 +16313,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8184,6 +16354,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8200,6 +16389,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8222,6 +16430,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8238,6 +16465,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8260,6 +16506,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8276,6 +16541,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8298,6 +16582,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8314,6 +16617,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8336,6 +16658,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8352,6 +16693,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8374,6 +16734,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8390,6 +16769,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8412,6 +16810,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8428,6 +16845,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8450,6 +16886,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8466,6 +16921,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8488,6 +16962,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8504,6 +16997,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8527,6 +17039,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8543,6 +17074,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8565,6 +17115,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8581,6 +17150,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8603,6 +17191,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8619,6 +17226,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8641,6 +17267,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8657,6 +17302,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8679,6 +17343,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8695,6 +17378,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8717,6 +17419,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8733,6 +17454,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8755,6 +17495,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8771,6 +17530,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8793,6 +17571,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8809,6 +17606,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8831,6 +17647,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8847,6 +17682,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8869,6 +17723,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8885,6 +17758,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8907,6 +17799,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8923,6 +17834,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8945,6 +17875,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8961,6 +17910,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -8983,6 +17951,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -8999,6 +17986,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9021,6 +18027,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9037,6 +18062,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9059,6 +18103,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9075,6 +18138,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9097,6 +18179,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9113,6 +18214,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9135,6 +18255,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9151,6 +18290,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9173,6 +18331,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9189,6 +18366,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9211,6 +18407,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9227,6 +18442,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9249,6 +18483,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9265,6 +18518,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9287,6 +18559,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9303,6 +18594,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9325,6 +18635,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9341,6 +18670,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9363,6 +18711,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9379,6 +18746,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9401,6 +18787,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9417,6 +18822,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9439,6 +18863,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9455,6 +18898,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9477,6 +18939,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9493,6 +18974,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9515,6 +19015,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9531,6 +19050,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9553,6 +19091,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9569,6 +19126,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9591,6 +19167,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9607,6 +19202,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9629,6 +19243,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9645,6 +19278,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9667,6 +19319,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9683,6 +19354,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9705,6 +19395,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9721,6 +19430,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9746,6 +19474,25 @@ No root-path keylog matched this commit; start the promoted keylogger/Windows co
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9762,6 +19509,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9784,6 +19550,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9800,6 +19585,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9822,6 +19626,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9838,6 +19661,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9860,6 +19702,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9876,6 +19737,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9898,6 +19778,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9914,6 +19813,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9936,6 +19854,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9952,6 +19889,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -9974,6 +19930,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -9990,6 +19965,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10012,6 +20006,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10028,6 +20041,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10050,6 +20082,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10066,6 +20117,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10088,6 +20158,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10104,6 +20193,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10126,6 +20234,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10142,6 +20269,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10164,6 +20310,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10180,6 +20345,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10202,6 +20386,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10218,6 +20421,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10240,6 +20462,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10256,6 +20497,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10278,6 +20538,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10294,6 +20573,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10316,6 +20614,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10332,6 +20649,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10354,6 +20690,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10370,6 +20725,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10392,6 +20766,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10408,6 +20801,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10430,6 +20842,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10446,6 +20877,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10468,6 +20918,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10484,6 +20953,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10506,6 +20994,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10522,6 +21029,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10544,6 +21070,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10560,6 +21105,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10582,6 +21146,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10598,6 +21181,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10620,6 +21222,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10636,6 +21257,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10658,6 +21298,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10674,6 +21333,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10696,6 +21374,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10712,6 +21409,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10734,6 +21450,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10750,6 +21485,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10772,6 +21526,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10788,6 +21561,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10810,6 +21602,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10826,6 +21637,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10848,6 +21678,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10864,6 +21713,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10886,6 +21754,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10902,6 +21789,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10924,6 +21830,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10940,6 +21865,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -10963,6 +21907,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -10979,6 +21942,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11001,6 +21983,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11017,6 +22018,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11039,6 +22059,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11055,6 +22094,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11077,6 +22135,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11093,6 +22170,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11115,6 +22211,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11131,6 +22246,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11153,6 +22287,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11169,6 +22322,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11191,6 +22363,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11207,6 +22398,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11229,6 +22439,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11245,6 +22474,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11267,6 +22515,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11283,6 +22550,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11305,6 +22591,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11321,6 +22626,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11343,6 +22667,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11359,6 +22702,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11381,6 +22743,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11397,6 +22778,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11419,6 +22819,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11435,6 +22854,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11457,6 +22895,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11473,6 +22930,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11495,6 +22971,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11511,6 +23006,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11533,6 +23047,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11549,6 +23082,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11571,6 +23123,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11587,6 +23158,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11609,6 +23199,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11625,6 +23234,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11647,6 +23275,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11663,6 +23310,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11685,6 +23351,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11701,6 +23386,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11723,6 +23427,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11739,6 +23462,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11761,6 +23503,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11777,6 +23538,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11799,6 +23579,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11815,6 +23614,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11837,6 +23655,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11853,6 +23690,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11875,6 +23731,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11891,6 +23766,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11913,6 +23807,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11929,6 +23842,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11951,6 +23883,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -11967,6 +23918,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -11989,6 +23959,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12005,6 +23994,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12027,6 +24035,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12043,6 +24070,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12065,6 +24111,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12081,6 +24146,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12103,6 +24187,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12119,6 +24222,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12141,6 +24263,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12157,6 +24298,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12181,6 +24341,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12197,6 +24376,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12219,6 +24417,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12235,6 +24452,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12257,6 +24493,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12273,6 +24528,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12295,6 +24569,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12311,6 +24604,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12333,6 +24645,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12349,6 +24680,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12371,6 +24721,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12387,6 +24756,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12409,6 +24797,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12425,6 +24832,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12447,6 +24873,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12463,6 +24908,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12485,6 +24949,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12501,6 +24984,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12523,6 +25025,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12539,6 +25060,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12561,6 +25101,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12577,6 +25136,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12599,6 +25177,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12615,6 +25212,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12637,6 +25253,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12653,6 +25288,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12675,6 +25329,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12691,6 +25364,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12713,6 +25405,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12729,6 +25440,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12751,6 +25481,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12767,6 +25516,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12789,6 +25557,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12805,6 +25592,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12827,6 +25633,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12843,6 +25668,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12865,6 +25709,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12881,6 +25744,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12903,6 +25785,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12919,6 +25820,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12941,6 +25861,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12957,6 +25896,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -12979,6 +25937,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -12995,6 +25972,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13017,6 +26013,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13033,6 +26048,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13055,6 +26089,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13071,6 +26124,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13093,6 +26165,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13109,6 +26200,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13131,6 +26241,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13147,6 +26276,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13169,6 +26317,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13185,6 +26352,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13207,6 +26393,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13223,6 +26428,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13245,6 +26469,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13261,6 +26504,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13283,6 +26545,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13299,6 +26580,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13321,6 +26621,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13337,6 +26656,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13359,6 +26697,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13375,6 +26732,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13398,6 +26774,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13414,6 +26809,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13436,6 +26850,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13452,6 +26885,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13474,6 +26926,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13490,6 +26961,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13512,6 +27002,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13528,6 +27037,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13550,6 +27078,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13566,6 +27113,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13588,6 +27154,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13604,6 +27189,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13626,6 +27230,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13642,6 +27265,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13664,6 +27306,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13680,6 +27341,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13702,6 +27382,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13718,6 +27417,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13740,6 +27458,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13756,6 +27493,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13778,6 +27534,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13794,6 +27569,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13816,6 +27610,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13832,6 +27645,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13854,6 +27686,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13870,6 +27721,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13892,6 +27762,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13908,6 +27797,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13930,6 +27838,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13946,6 +27873,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -13968,6 +27914,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -13984,6 +27949,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14006,6 +27990,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14022,6 +28025,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14044,6 +28066,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14060,6 +28101,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14082,6 +28142,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14098,6 +28177,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14120,6 +28218,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14136,6 +28253,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14158,6 +28294,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14174,6 +28329,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14196,6 +28370,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14212,6 +28405,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14234,6 +28446,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14250,6 +28481,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14272,6 +28522,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14288,6 +28557,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14310,6 +28598,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14326,6 +28633,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14348,6 +28674,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14364,6 +28709,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14386,6 +28750,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14402,6 +28785,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14424,6 +28826,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14440,6 +28861,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14462,6 +28902,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14478,6 +28937,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14500,6 +28978,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14516,6 +29013,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14538,6 +29054,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14554,6 +29089,25 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
 
@@ -14576,6 +29130,25 @@ It captures earlier setup and organization steps; the latest class listing promp
 
 ---
 
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
+
+---
+
 ## [f94b57d] - 2026-12-31 21:41:13 IST
 
 - **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
@@ -14592,5 +29165,24 @@ Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open Cen
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
+## [b302eb0] - 2026-12-31 21:43:23 IST
+
+- **Progression**: `f94b57d` --> `d03231a` --> `b302eb0`
+- **Old Commit Hash**: `f94b57d`
+- **New Commit Hash**: `b302eb0`
+- **Timestamp (IST)**: `2026-12-31 21:43:23 IST`
+- **Commit Message**: `add ratings`
+
+### Progression Summary
+Added DemoReview model and sample parent reviews in Source-Code/lib/data/review_catalog.dart.
+Displayed star ratings on ClassCard in Source-Code/lib/widgets/class_card.dart.
+Added a clearly labeled "Sample Parent Reviews (Demo)" section to CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest ratings and reviews prompt was not yet flushed to the log file.
 
 ---
