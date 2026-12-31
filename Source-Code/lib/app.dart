@@ -1,9 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'screens/dashboard_screen.dart';
+import 'screens/bookings_screen.dart';
 import 'screens/explore_screen.dart';
-import 'screens/guide_screen.dart';
-import 'screens/history_screen.dart';
+import 'screens/home_screen.dart';
+import 'screens/saved_screen.dart';
+import 'screens/settings_screen.dart';
 import 'theme/app_theme.dart';
 
 class RainWaterApp extends StatefulWidget {
@@ -17,17 +18,20 @@ class _RainWaterAppState extends State<RainWaterApp> {
   final ThemeMode _themeMode = ThemeMode.system;
   int _selectedIndex = 0;
 
+  void _goToExplore() => setState(() => _selectedIndex = 1);
+
   @override
   Widget build(BuildContext context) {
     final destinations = <Widget>[
-      DashboardScreen(onCalculate: () => setState(() => _selectedIndex = 1)),
+      HomeScreen(onExplore: _goToExplore),
       const ExploreScreen(),
-      const HistoryScreen(),
-      const GuideScreen(),
+      SavedScreen(onExplore: _goToExplore),
+      BookingsScreen(onExplore: _goToExplore),
+      const SettingsScreen(),
     ];
 
     return MaterialApp(
-      title: 'RainWater Calculator',
+      title: 'SkillSprout',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,
@@ -40,8 +44,9 @@ class _RainWaterAppState extends State<RainWaterApp> {
           destinations: const [
             NavigationDestination(icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home), label: 'Home'),
             NavigationDestination(icon: Icon(Icons.search_outlined), selectedIcon: Icon(Icons.search), label: 'Explore'),
-            NavigationDestination(icon: Icon(Icons.history_outlined), selectedIcon: Icon(Icons.history), label: 'History'),
-            NavigationDestination(icon: Icon(Icons.menu_book_outlined), selectedIcon: Icon(Icons.menu_book), label: 'Guide'),
+            NavigationDestination(icon: Icon(Icons.bookmark_outline), selectedIcon: Icon(Icons.bookmark), label: 'Saved'),
+            NavigationDestination(icon: Icon(Icons.calendar_today_outlined), selectedIcon: Icon(Icons.calendar_today), label: 'Bookings'),
+            NavigationDestination(icon: Icon(Icons.settings_outlined), selectedIcon: Icon(Icons.settings), label: 'Settings'),
           ],
         ),
       ),
