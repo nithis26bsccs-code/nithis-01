@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -20,6 +39,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -42,6 +80,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -58,6 +115,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -80,6 +156,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -96,6 +191,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -118,6 +232,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -134,6 +267,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -156,6 +308,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -172,6 +343,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -194,6 +384,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -210,6 +419,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -232,6 +460,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -248,6 +495,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -270,6 +536,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -286,6 +571,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -308,6 +612,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -324,6 +647,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -346,6 +688,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -362,6 +723,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -384,6 +764,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -400,6 +799,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -422,6 +840,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -438,6 +875,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -460,6 +916,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -476,6 +951,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -498,6 +992,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -514,6 +1027,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -536,6 +1068,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -552,6 +1103,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -574,6 +1144,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -590,6 +1179,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -613,6 +1221,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -629,6 +1256,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -651,6 +1297,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -667,6 +1332,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -689,6 +1373,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -705,6 +1408,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -727,6 +1449,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -743,6 +1484,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -765,6 +1525,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -781,6 +1560,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -803,6 +1601,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -819,6 +1636,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -841,6 +1677,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -857,6 +1712,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -879,6 +1753,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -895,6 +1788,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -917,6 +1829,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -933,6 +1864,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -955,6 +1905,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -971,6 +1940,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -993,6 +1981,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1009,6 +2016,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1031,6 +2057,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1047,6 +2092,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1069,6 +2133,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1085,6 +2168,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1107,6 +2209,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1123,6 +2244,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1145,6 +2285,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1161,6 +2320,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1183,6 +2361,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1199,6 +2396,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1223,6 +2439,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1239,6 +2474,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1261,6 +2515,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1277,6 +2550,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1299,6 +2591,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1315,6 +2626,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1337,6 +2667,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1353,6 +2702,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1375,6 +2743,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1391,6 +2778,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1413,6 +2819,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1429,6 +2854,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1451,6 +2895,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1467,6 +2930,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1489,6 +2971,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1505,6 +3006,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1527,6 +3047,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1543,6 +3082,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1565,6 +3123,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1581,6 +3158,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1603,6 +3199,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1619,6 +3234,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1641,6 +3275,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1657,6 +3310,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1679,6 +3351,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1695,6 +3386,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1717,6 +3427,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1733,6 +3462,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1755,6 +3503,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1771,6 +3538,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1793,6 +3579,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1809,6 +3614,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1832,6 +3656,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1848,6 +3691,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1870,6 +3732,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1886,6 +3767,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1908,6 +3808,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1924,6 +3843,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1946,6 +3884,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -1962,6 +3919,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -1984,6 +3960,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2000,6 +3995,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2022,6 +4036,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2038,6 +4071,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2060,6 +4112,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2076,6 +4147,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2098,6 +4188,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2114,6 +4223,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2136,6 +4264,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2152,6 +4299,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2174,6 +4340,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2190,6 +4375,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2212,6 +4416,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2228,6 +4451,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2250,6 +4492,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2266,6 +4527,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2288,6 +4568,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2304,6 +4603,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2326,6 +4644,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2342,6 +4679,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2364,6 +4720,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2380,6 +4755,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2402,6 +4796,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2418,6 +4831,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2443,6 +4875,25 @@ A newer log, 2026-12-10__23-00-00.log, is empty, and no root keylogger/ logs exi
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2459,6 +4910,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2481,6 +4951,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2497,6 +4986,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2519,6 +5027,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2535,6 +5062,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2557,6 +5103,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2573,6 +5138,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2595,6 +5179,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2611,6 +5214,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2633,6 +5255,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2649,6 +5290,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2671,6 +5331,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2687,6 +5366,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2709,6 +5407,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2725,6 +5442,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2747,6 +5483,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2763,6 +5518,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2785,6 +5559,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2801,6 +5594,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2823,6 +5635,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2839,6 +5670,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2861,6 +5711,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2877,6 +5746,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2899,6 +5787,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2915,6 +5822,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2937,6 +5863,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2953,6 +5898,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -2975,6 +5939,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -2991,6 +5974,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3013,6 +6015,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3029,6 +6050,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3052,6 +6092,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3068,6 +6127,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3090,6 +6168,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3106,6 +6203,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3128,6 +6244,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3144,6 +6279,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3166,6 +6320,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3182,6 +6355,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3204,6 +6396,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3220,6 +6431,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3242,6 +6472,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3258,6 +6507,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3280,6 +6548,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3296,6 +6583,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3318,6 +6624,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3334,6 +6659,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3356,6 +6700,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3372,6 +6735,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3394,6 +6776,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3410,6 +6811,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3432,6 +6852,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3448,6 +6887,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3470,6 +6928,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3486,6 +6963,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3508,6 +7004,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3524,6 +7039,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3546,6 +7080,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3562,6 +7115,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3584,6 +7156,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3600,6 +7191,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3622,6 +7232,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3638,6 +7267,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3662,6 +7310,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3678,6 +7345,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3700,6 +7386,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3716,6 +7421,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3738,6 +7462,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3754,6 +7497,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3776,6 +7538,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3792,6 +7573,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3814,6 +7614,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3830,6 +7649,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3852,6 +7690,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3868,6 +7725,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3890,6 +7766,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3906,6 +7801,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3928,6 +7842,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3944,6 +7877,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -3966,6 +7918,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -3982,6 +7953,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4004,6 +7994,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4020,6 +8029,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4042,6 +8070,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4058,6 +8105,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4080,6 +8146,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4096,6 +8181,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4118,6 +8222,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4134,6 +8257,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4156,6 +8298,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4172,6 +8333,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4194,6 +8374,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4210,6 +8409,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4232,6 +8450,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4248,6 +8485,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4271,6 +8527,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4287,6 +8562,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4309,6 +8603,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4325,6 +8638,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4347,6 +8679,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4363,6 +8714,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4385,6 +8755,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4401,6 +8790,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4423,6 +8831,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4439,6 +8866,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4461,6 +8907,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4477,6 +8942,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4499,6 +8983,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4515,6 +9018,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4537,6 +9059,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4553,6 +9094,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4575,6 +9135,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4591,6 +9170,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4613,6 +9211,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4629,6 +9246,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4651,6 +9287,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4667,6 +9322,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4689,6 +9363,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4705,6 +9398,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4727,6 +9439,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4743,6 +9474,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4765,6 +9515,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4781,6 +9550,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4803,6 +9591,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4819,6 +9626,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4841,6 +9667,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4857,6 +9702,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4882,6 +9746,25 @@ No root-path keylog matched this commit; start the promoted keylogger/Windows co
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4898,6 +9781,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4920,6 +9822,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4936,6 +9857,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4958,6 +9898,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -4974,6 +9933,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -4996,6 +9974,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5012,6 +10009,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5034,6 +10050,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5050,6 +10085,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5072,6 +10126,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5088,6 +10161,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5110,6 +10202,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5126,6 +10237,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5148,6 +10278,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5164,6 +10313,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5186,6 +10354,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5202,6 +10389,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5224,6 +10430,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5240,6 +10465,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5262,6 +10506,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5278,6 +10541,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5300,6 +10582,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5316,6 +10617,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5338,6 +10658,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5354,6 +10693,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5376,6 +10734,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5392,6 +10769,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5414,6 +10810,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5430,6 +10845,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5452,6 +10886,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5468,6 +10921,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5491,6 +10963,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5507,6 +10998,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5529,6 +11039,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5545,6 +11074,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5567,6 +11115,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5583,6 +11150,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5605,6 +11191,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5621,6 +11226,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5643,6 +11267,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5659,6 +11302,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5681,6 +11343,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5697,6 +11378,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5719,6 +11419,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5735,6 +11454,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5757,6 +11495,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5773,6 +11530,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5795,6 +11571,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5811,6 +11606,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5833,6 +11647,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5849,6 +11682,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5871,6 +11723,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5887,6 +11758,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5909,6 +11799,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5925,6 +11834,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5947,6 +11875,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -5963,6 +11910,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -5985,6 +11951,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6001,6 +11986,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6023,6 +12027,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6039,6 +12062,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6061,6 +12103,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6077,6 +12138,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6101,6 +12181,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6117,6 +12216,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6139,6 +12257,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6155,6 +12292,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6177,6 +12333,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6193,6 +12368,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6215,6 +12409,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6231,6 +12444,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6253,6 +12485,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6269,6 +12520,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6291,6 +12561,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6307,6 +12596,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6329,6 +12637,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6345,6 +12672,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6367,6 +12713,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6383,6 +12748,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6405,6 +12789,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6421,6 +12824,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6443,6 +12865,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6459,6 +12900,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6481,6 +12941,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6497,6 +12976,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6519,6 +13017,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6535,6 +13052,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6557,6 +13093,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6573,6 +13128,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6595,6 +13169,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6611,6 +13204,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6633,6 +13245,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6649,6 +13280,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6671,6 +13321,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6687,6 +13356,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6710,6 +13398,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6726,6 +13433,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6748,6 +13474,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6764,6 +13509,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6786,6 +13550,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6802,6 +13585,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6824,6 +13626,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6840,6 +13661,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6862,6 +13702,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6878,6 +13737,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6900,6 +13778,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6916,6 +13813,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6938,6 +13854,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6954,6 +13889,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -6976,6 +13930,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -6992,6 +13965,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -7014,6 +14006,25 @@ It also shows invoking /commit-progression-changelog-builder with the commit mes
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -7030,6 +14041,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -7052,6 +14082,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -7068,6 +14117,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -7090,6 +14158,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -7106,6 +14193,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -7128,6 +14234,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -7144,6 +14269,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -7166,6 +14310,25 @@ It captures the previous folder organization steps; the latest prompt for clean 
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -7182,6 +14345,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -7204,6 +14386,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -7220,6 +14421,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -7242,6 +14462,25 @@ It captures earlier setup and organization steps; the latest search and filter p
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -7258,6 +14497,25 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
 
@@ -7280,6 +14538,25 @@ It captures earlier setup and organization steps; the latest navigation prompt w
 
 ---
 
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
+
+---
+
 ## [d8751e4] - 2026-12-31 21:33:59 IST
 
 - **Progression**: `f8cf96d` --> `190bf18` --> `d8751e4`
@@ -7296,5 +14573,24 @@ Verified the changes with flutter analyze (0 issues).
 ### Keylogger Report
 setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
 It captures earlier setup and organization steps; the latest class listing prompt was not yet flushed to the log file.
+
+---
+
+## [f94b57d] - 2026-12-31 21:41:13 IST
+
+- **Progression**: `d8751e4` --> `f09b0fd` --> `f94b57d`
+- **Old Commit Hash**: `d8751e4`
+- **New Commit Hash**: `f94b57d`
+- **Timestamp (IST)**: `2026-12-31 21:41:13 IST`
+- **Commit Message**: `create learning`
+
+### Progression Summary
+Added LearningCentre model in Source-Code/lib/models/learning_centre.dart and demo centre catalog in Source-Code/lib/data/centre_catalog.dart.
+Created CentreProfileScreen in Source-Code/lib/screens/centre_profile_screen.dart showing centre name, contact details, location, demo listing badge, and available classes.
+Wired class card taps in Source-Code/lib/screens/explore_screen.dart to open CentreProfileScreen and verified with flutter analyze (0 issues).
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__15-02-20.log records the session in Visual Studio Code on nithis-01.
+It captures earlier setup and organization steps; the latest learning centre profile prompt was not yet flushed to the log file.
 
 ---
